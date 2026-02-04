@@ -1,33 +1,23 @@
 import { useEffect, useRef } from "react";
 import "../Styles/BackgroundVideo.css";
-import LiquidEther from '../LiquidEther';
+import Beams from '../components/Beams';
 
 export default function BackgroundVideo() {
   
 
 
   return (
-    <div style={{ width: '100%', height: '100%', position: 'relative' }}>
-  <LiquidEther
-    colors={[ '#5227FF', '#FF9FFC', '#B19EEF' ]}
-    mouseForce={20}
-    cursorSize={100}
-    isViscous
-    viscous={30}
-    iterationsViscous={32}
-    iterationsPoisson={32}
-    resolution={0.5}
-    isBounce={false}
-    autoDemo
-    autoSpeed={0.5}
-    autoIntensity={2.2}
-    takeoverDuration={0.25}
-    autoResumeDelay={3000}
-    autoRampDuration={0.6}
-    color0="#5227FF"
-    color1="#FF9FFC"
-    color2="#B19EEF"
-/>
+   <div style={{ width: '100%', height: '100%', position: 'relative' }}>
+  <Beams
+    beamWidth={1.9}
+    beamHeight={30}
+    beamNumber={20}
+    lightColor="#ffffff"
+    speed={2}
+    noiseIntensity={1.75}
+    scale={0.2}
+    rotation={30}
+  />
 </div>
   );
 }
